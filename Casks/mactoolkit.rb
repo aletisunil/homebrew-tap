@@ -1,6 +1,6 @@
 cask "mactoolkit" do
-  version "2.9"
-  sha256 "72e46aae14e0123cfe2a648d4d1cae2b7cf0e00cc94ca3a597c8e17614717fc4"
+  version "2.10"
+  sha256 "7c6a3bc07c717f347ebde98d47e81e5aec9e67ba7b1b6ee0a53aec1f769a03e8"
 
   url "https://github.com/aletisunil/macToolKit/releases/download/v#{version}/macToolKit.dmg"
   name "macToolKit"
