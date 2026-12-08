@@ -1,6 +1,6 @@
 cask "dictify" do
-  version "1.33"
-  sha256 "4ce0f64a303de4b20ccef69b533f63a0e7068b41660a3f33fa0e4f1c1b895429"
+  version "1.34"
+  sha256 "4c64b899564e98dee5e6e8de90f90535f0dcfde30553f2a538af02ade12e3839"
 
   url "https://github.com/aletisunil/Dictify/releases/download/v#{version}/Dictify.dmg"
   name "Dictify"
